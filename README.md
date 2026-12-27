@@ -172,21 +172,15 @@ Statistical significance in this single recording excerpt should be interpreted 
 ## Repository structure
 
 ```text
-P1_Neural_Signal_Processing/
-├── README.md
-├── environment.yml
-├── scripts/                 # Analysis and validation scripts
-├── notebooks/               # Exploratory notebooks, if applicable
+01_Neural_Signal_Processing/
+│
 ├── data/
-│   ├── raw/                 # Source data location (not committed)
-│   └── processed/            # Intermediate data (only if selected for release)
-├── figures/                 # Ten selected figures embedded in this README
+├── docs/
+├── figures/
 ├── results/
-│   ├── figures/              # Full set of generated figures and diagnostics
-│   ├── tables/               # CSV summaries and tabular outputs
-│   └── ...                   # Other generated outputs, where relevant
-├── report/                   # Project report and supporting documentation
-└── references/               # Bibliography and methodological references
+├── scripts/
+├── README.md
+└── environment.yml
 ```
 
 The `figures/` directory at the repository root contains the ten selected images embedded in this README. The full set of generated analysis outputs is retained locally under `results/figures/`. Large raw data files and redundant intermediate arrays should not be committed.
