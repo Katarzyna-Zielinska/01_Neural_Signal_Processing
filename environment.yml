@@ -1,0 +1,18 @@
+name: neuro_signal
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - mne
+  - jupyterlab
+  - matplotlib
+  - seaborn
+  - ipykernel
+  - pynwb
+  - h5py
+prefix: /home/katja/miniconda3/envs/neuro_signal
