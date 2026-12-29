@@ -175,7 +175,6 @@ Statistical significance in this single recording excerpt should be interpreted 
 01_Neural_Signal_Processing/
 │
 ├── data/
-├── docs/
 ├── figures/
 ├── results/
 ├── scripts/
@@ -183,13 +182,12 @@ Statistical significance in this single recording excerpt should be interpreted 
 └── environment.yml
 ```
 
-- `data/` — data used in the project.
-- `docs/` — project documentation.
-- `figures/` — selected figures embedded in this README.
-- `results/` — generated analysis results.
-- `scripts/` — Python scripts implementing the analysis pipeline.
-- `README.md` — project description, methods, selected results, and documentation.
-- `environment.yml` — Conda environment specification.
+- `data/` - data used in the project.
+- `figures/` - selected figures embedded in this README.
+- `results/` - generated analysis results.
+- `scripts/` - Python scripts implementing the analysis pipeline.
+- `README.md` - project description, methods, selected results, and documentation.
+- `environment.yml` - Conda environment specification.
 
 The tree above reflects the repository layout shown on GitHub. It intentionally lists only the top-level directories and files; it does not imply the presence of any particular subdirectory.
 
