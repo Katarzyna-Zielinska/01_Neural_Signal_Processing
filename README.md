@@ -231,6 +231,27 @@ For reproducibility, retain:
 
 Do not commit private data, large raw recordings, credentials, or temporary files. Before publishing, verify every relative figure link in this README against the actual contents of the repository's top-level `figures/` directory.
 
-## References
+# References
 
-The source dataset is available through the [DANDI Archive](https://dandiarchive.org/) under identifier **000253**. Method-specific references should be listed in `docs/` or the project report and cited consistently.
+1.	Egger B, editor. Neurogenetics: current topics in cellular and developmental neurobiology. Cham: Springer; 2023. doi: 10.1007/978-3-031-07793-7. 
+2.	Haier RJ. The neuroscience of intelligence. 2nd ed. Cambridge: Cambridge University Press; 2023. ISBN: 9781009295062. 
+3.	Wood NW, editor. Neurogenetics: a guide for clinicians. Cambridge: Cambridge University Press; 2012. ISBN: 9780521543729. 
+4.	Dayan P, Abbott LF. Theoretical neuroscience: computational and mathematical modeling of neural systems. Cambridge (MA): MIT Press; 2001. ISBN: 9780262041997. 
+5.	Miller P. An introductory course in computational neuroscience. Cambridge (MA): MIT Press; 2018. ISBN: 9780262038256. 
+6.	Longstaff A. Krótkie wykłady: neurobiologia. Wróbel A, tłum. Warszawa: Wydawnictwo Naukowe PWN; 2012. ISBN: 9788301138059. 
+7.	Dickin Z. Neurobiology: the biology of the nervous system. Independently published; 2026. ISBN: 9798197768940.
+8.	Yuste R, Barczak A, Golan MP, editors. Wykłady z neuronauki. Warszawa: PZWL; 2026. ISBN: 9788301251444. 
+9.	Tadeusiewicz R, editor. Neurocybernetyka teoretyczna. Warszawa: Wydawnictwa Uniwersytetu Warszawskiego; 2009. ISBN: 9788323540274. 
+10.	Wójcik GM. Modelowanie i eksploracja sieci neuronów biologicznych w GENESIS. Lublin: Instytut Informatyki UMCS; 2012. ISBN: 9788362773305. 
+11.	Osowski S. Sieci neuronowe do przetwarzania informacji. Wyd. 5 rozszerz. Warszawa: Oficyna Wydawnicza Politechniki Warszawskiej; 2025. ISBN: 9788381567749. 
+12.	Bosak M. Atlas elektroencefalografii. Kraków: Wydawnictwo Uniwersytetu Jagiellońskiego; 2017. ISBN: 9788323343110. 
+
+---
+
+# Author
+
+**Katarzyna Zielińska**
+
+Mouse Brain Neuroinformatics Portfolio
+
+2027
